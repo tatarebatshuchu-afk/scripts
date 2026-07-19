@@ -22,4 +22,4 @@ loadModule("choice.lua")
 loadModule("save.lua")
 loadModule("exit.lua")
 
-uefi.init()
+return uefi.init()
